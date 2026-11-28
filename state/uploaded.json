@@ -59,6 +59,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T13:59:58.502512+00:00"
+    },
+    "11BECJeuYxNFE3iMastFA-OkEhWjk5EpE": {
+      "name": "The Python That Almost KILLED Him\u2026 \ud83d\ude31\ud83d\udc0d #Python #Snake #Survival #Jungle #Shorts.mp4",
+      "yt_id": "ZQela28rg6E",
+      "yt_url": "https://youtu.be/ZQela28rg6E",
+      "title": "The jungle's most terrifying escape...",
+      "topic": "Jungle Snake",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#snake",
+        "#jungle"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T22:44:40.557587+00:00"
     }
   },
   "history": [
@@ -93,6 +108,14 @@
       "topic": "Wildlife Predators",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T13:59:58.502512+00:00"
+    },
+    {
+      "drive_id": "11BECJeuYxNFE3iMastFA-OkEhWjk5EpE",
+      "yt_id": "ZQela28rg6E",
+      "title": "The jungle's most terrifying escape...",
+      "topic": "Jungle Snake",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T22:44:40.557587+00:00"
     }
   ]
 }
