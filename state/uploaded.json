@@ -119,6 +119,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-30T16:43:25.783901+00:00"
+    },
+    "1UDuTYoc8KaO1RKymQMWLAAfCXlJ10Zke": {
+      "name": "This Animal FIGHTS Lions\u2026 And WALKS Away! \ud83e\udda1\ud83d\ude31 #HoneyBadger #Wildlife #Africa #Fearless #Shorts.mp4",
+      "yt_id": "z6xsA2i5NrY",
+      "yt_url": "https://youtu.be/z6xsA2i5NrY",
+      "title": "Watch this animal's crazy reaction!",
+      "topic": "Wildlife Interaction",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#nature"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-01T07:36:14.095397+00:00"
     }
   },
   "history": [
@@ -185,6 +200,14 @@
       "topic": "Cats in boxes",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-30T16:43:25.783901+00:00"
+    },
+    {
+      "drive_id": "1UDuTYoc8KaO1RKymQMWLAAfCXlJ10Zke",
+      "yt_id": "z6xsA2i5NrY",
+      "title": "Watch this animal's crazy reaction!",
+      "topic": "Wildlife Interaction",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-01T07:36:14.095397+00:00"
     }
   ]
 }
