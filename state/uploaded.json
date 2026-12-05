@@ -194,6 +194,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-04T19:40:48.537625+00:00"
+    },
+    "1AoYTmdAK3ugd-ZReS6zJdT1ChskiEGHX": {
+      "name": "This Cat HATES Bath Time\u2026 And WINS the War! \ud83d\ude3e\ud83d\udec1 #FunnyCats #Cats #GrumpyCat #FunnyAnimals #Shorts.mp4",
+      "yt_id": "Tu1gGC2y828",
+      "yt_url": "https://youtu.be/Tu1gGC2y828",
+      "title": "This cat's reaction is priceless!",
+      "topic": "Cat bath",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#cat",
+        "#funny"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T14:06:52.651102+00:00"
     }
   },
   "history": [
@@ -300,6 +315,14 @@
       "topic": "Rainforest Wildlife",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-04T19:40:48.537625+00:00"
+    },
+    {
+      "drive_id": "1AoYTmdAK3ugd-ZReS6zJdT1ChskiEGHX",
+      "yt_id": "Tu1gGC2y828",
+      "title": "This cat's reaction is priceless!",
+      "topic": "Cat bath",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T14:06:52.651102+00:00"
     }
   ]
 }
