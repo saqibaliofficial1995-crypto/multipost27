@@ -209,6 +209,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T14:06:52.651102+00:00"
+    },
+    "18nMWjD8HJ5ViRdMCkNLmjRoDCP7g0WGM": {
+      "name": "This Lizard BITES You\u2026 Then WAITS for You to Die! \ud83e\udd8e\ud83d\ude31 #KomodoDragon #Lizard #Wildlife #Survival #Shorts.mp4",
+      "yt_id": "H2KggEogeEE",
+      "yt_url": "https://youtu.be/H2KggEogeEE",
+      "title": "The wild truth you need to see...",
+      "topic": "Wildlife Nature",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#nature"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-05T22:59:56.295754+00:00"
     }
   },
   "history": [
@@ -323,6 +338,14 @@
       "topic": "Cat bath",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T14:06:52.651102+00:00"
+    },
+    {
+      "drive_id": "18nMWjD8HJ5ViRdMCkNLmjRoDCP7g0WGM",
+      "yt_id": "H2KggEogeEE",
+      "title": "The wild truth you need to see...",
+      "topic": "Wildlife Nature",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-05T22:59:56.295754+00:00"
     }
   ]
 }
