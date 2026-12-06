@@ -224,6 +224,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-05T22:59:56.295754+00:00"
+    },
+    "17c7NbLMVFXhaILhs7lfWjSUYXjOP8Enx": {
+      "name": "Her Cub Cried ONCE\u2026 Then SHE Came! \ud83e\udd81\ud83d\ude31 #Lioness #LionCub #Wildlife #MotherLove #Shorts.mp4",
+      "yt_id": "KH5f2zncKOA",
+      "yt_url": "https://youtu.be/KH5f2zncKOA",
+      "title": "The most unexpected lion encounter!",
+      "topic": "Wildlife Encounter",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#lion"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T14:17:34.063092+00:00"
     }
   },
   "history": [
@@ -346,6 +361,14 @@
       "topic": "Wildlife Nature",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-05T22:59:56.295754+00:00"
+    },
+    {
+      "drive_id": "17c7NbLMVFXhaILhs7lfWjSUYXjOP8Enx",
+      "yt_id": "KH5f2zncKOA",
+      "title": "The most unexpected lion encounter!",
+      "topic": "Wildlife Encounter",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T14:17:34.063092+00:00"
     }
   ]
 }
