@@ -239,6 +239,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-06T14:17:34.063092+00:00"
+    },
+    "1Ko_3v_ak35bUKaIqZEu_6Kq65OtZ11Wd": {
+      "name": "This Animal Has THREE Hearts and ESCAPES Any Tank! \ud83d\udc19\ud83d\ude31 #Octopus #Ocean #Wildlife #SeaAnimals #Shorts.mp4",
+      "yt_id": "ZL8ImxJuWwA",
+      "yt_url": "https://youtu.be/ZL8ImxJuWwA",
+      "title": "Watch this octopus escape in slow motion!",
+      "topic": "octopus anatomy",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#octopus",
+        "#oceanlife"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-06T23:09:43.595442+00:00"
     }
   },
   "history": [
@@ -369,6 +384,14 @@
       "topic": "Wildlife Encounter",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-06T14:17:34.063092+00:00"
+    },
+    {
+      "drive_id": "1Ko_3v_ak35bUKaIqZEu_6Kq65OtZ11Wd",
+      "yt_id": "ZL8ImxJuWwA",
+      "title": "Watch this octopus escape in slow motion!",
+      "topic": "octopus anatomy",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-06T23:09:43.595442+00:00"
     }
   ]
 }
