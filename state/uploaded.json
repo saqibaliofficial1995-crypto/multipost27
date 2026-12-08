@@ -284,6 +284,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-08T05:36:49.991600+00:00"
+    },
+    "1LV69u9KE1ruLskGh4kBtjNQsimV0XMFm": {
+      "name": "This Animal LAUGHS\u2026 Before It CRUSHES Bones! \ud83d\ude31 #Hyena #Wildlife #Africa #Predator #Shorts.mp4",
+      "yt_id": "qM7bAd4QYPQ",
+      "yt_url": "https://youtu.be/qM7bAd4QYPQ",
+      "title": "The truth about what they do at night",
+      "topic": "Wildlife Hyena",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#hyena"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-08T22:17:36.212398+00:00"
     }
   },
   "history": [
@@ -438,6 +453,14 @@
       "topic": "Wildlife photography",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-08T05:36:49.991600+00:00"
+    },
+    {
+      "drive_id": "1LV69u9KE1ruLskGh4kBtjNQsimV0XMFm",
+      "yt_id": "qM7bAd4QYPQ",
+      "title": "The truth about what they do at night",
+      "topic": "Wildlife Hyena",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-08T22:17:36.212398+00:00"
     }
   ]
 }
