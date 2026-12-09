@@ -14,5 +14,30 @@
   "watermark": "@funnycatshub",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a fun, lively, expressive male comedy-narrator voice with crisp viral Shorts pacing:"
+  "style": "Read aloud in a fun, lively, expressive male comedy-narrator voice with crisp viral Shorts pacing:",
+  "visual": {
+    "style_label": "Comedy Pop \u2022 FreeSans Sunny Orange (Mid-Lower)",
+    "caption_mode": "karaoke_pop",
+    "font_name": "FreeSans",
+    "font_size": 62,
+    "primary_color": "&H00FFFFFF&",
+    "highlight_color": "&H0000B4FF&",
+    "outline_color": "&H00000000&",
+    "bold": true,
+    "italic": false,
+    "border_style": 1,
+    "outline": 7,
+    "shadow": 3,
+    "alignment": 2,
+    "margin_v": 530,
+    "margin_lr": 85,
+    "text_case": "upper",
+    "words_per_chunk": 2,
+    "max_chars": 18,
+    "watermark": "Funny Cats Hub",
+    "wm_align": 7,
+    "wm_margin_v": 120,
+    "wm_margin_lr": 50,
+    "wm_size": 28
+  }
 }
