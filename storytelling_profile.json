@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "channel_num": 27,
+  "name": "Funny Cats Hub",
+  "niche": "Funny Animals & Reactions",
+  "voice": "Fenrir",
+  "gender": "Male",
+  "pitch": 1.02,
+  "tempo": 1.06,
+  "studio_eq": true,
+  "color": "&H0000B4FF&",
+  "color_name": "Sunny Orange",
+  "font_size": 60,
+  "watermark": "@funnycatshub",
+  "original_audio_volume": 0.16,
+  "voiceover_volume": 1.28,
+  "style": "Read aloud in a fun, lively, expressive male comedy-narrator voice with crisp viral Shorts pacing:"
+}
